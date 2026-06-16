@@ -1,0 +1,32 @@
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.metadata
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# ENV
+.env
+.env.*
+
+# Local configs
+android/local.properties
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
