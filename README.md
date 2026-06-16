@@ -144,23 +144,6 @@ ios/Runner/GoogleService-Info.plist
 
 ---
 
-## 📸 Screenshots
-
-### Login Screen
-![Login](assets/screenshots/login.png)
-
-### Home Screen
-![Home](assets/screenshots/home.png)
-
-### Members Management
-![Members](assets/screenshots/members.png)
-
-### Events
-![Events](assets/screenshots/events.png)
-
-### Donations / PIX
-![PIX](assets/screenshots/pix.png)
-
 > Screenshots may vary depending on the current version of the application.
 
 ---
